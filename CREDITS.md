@@ -8,7 +8,7 @@ processor module was written by its author below; Ghidra-Rare's changes are list
 | | |
 |---|---|
 | Source | [pkooiman/micronova_ghidra](https://github.com/pkooiman/micronova_ghidra), commit `0380ce8362c7baccdaea75d9072b2add9ff723c2` (2026-10-25) |
-| Ghidra-Rare fork | [aleph-void/micronova_ghidra](https://github.com/aleph-void/micronova_ghidra/tree/ghidra-rare), branch `ghidra-rare` |
+| Ghidra-Rare fork | [aleph-void/AV-Ghidra-SLEIGH-DataGeneral-Micronova](https://github.com/aleph-void/AV-Ghidra-SLEIGH-DataGeneral-Micronova/tree/ghidra-rare), branch `ghidra-rare` |
 | License | MIT (`LICENSE`, "Copyright (c) 2026 Peter Kooiman", added by the author on 2026-10-25, unchanged) |
 | Original author | Peter Kooiman ([@pkooiman](https://github.com/pkooiman)): the microNOVA SLEIGH specification, specs, extension skeleton and the 11.3.1 build in `dist/` (2025) |
 

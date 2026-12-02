@@ -9,7 +9,7 @@ community module that Ghidra-Rare imported, tested against MAME and real code, a
 - MIT.
 - See [CREDITS.md](CREDITS.md) for the upstream commit, the references used and every change.
 - It targets Ghidra 12.1.4, and also builds on 12.1.3 and 12.2. Prebuilt zips are on the fork's
-  [Releases page](https://github.com/aleph-void/micronova_ghidra/releases).
+  [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-DataGeneral-Micronova/releases).
 
 "Micronova" here is the Data General processor. It has nothing to do with the Micronova
 pellet-stove controllers.

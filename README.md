@@ -2,7 +2,7 @@
 > releases and test suites; see [GHIDRA-RARE.md](GHIDRA-RARE.md) for the test results and
 > remaining gaps, and [CREDITS.md](CREDITS.md) for the original author and every change.
 > Prebuilt zips for Ghidra 12.1.3, 12.1.4 and 12.2 are on this fork's
-> [Releases page](https://github.com/aleph-void/micronova_ghidra/releases). The original README
+> [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-DataGeneral-Micronova/releases). The original README
 > follows; the notes marked *Ghidra-Rare* were added.
 
 # Micronova processor module for Ghidra
@@ -14,7 +14,7 @@
 - Download the zip file from the dist directory.
 
   *Ghidra-Rare:* the zip in `dist/` is the original build for Ghidra 11.3.1. For Ghidra 12.1.3,
-  12.1.4 or 12.2 use the zip from the fork's [Releases page](https://github.com/aleph-void/micronova_ghidra/releases).
+  12.1.4 or 12.2 use the zip from the fork's [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-DataGeneral-Micronova/releases).
 
 - Start Ghidra
 - Menu File -> Install extensions
